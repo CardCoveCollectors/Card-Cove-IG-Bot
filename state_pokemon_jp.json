@@ -1,7 +1,6 @@
 {
-  "last_index": 53,
+  "last_index": 54,
   "history": [
-    "M2a",
     "M2",
     "T-P",
     "MBD",
@@ -50,6 +49,7 @@
     "SV-P/ID",
     "SV-P/TH",
     "svAW",
+    "svAM",
     "svAM"
   ]
 }
