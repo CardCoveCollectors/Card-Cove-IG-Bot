@@ -1,10 +1,7 @@
 {
-  "last_index": 8,
+  "last_index": 11,
   "last_list_type": "least_expensive",
   "history": [
-    "sv8",
-    "sv7",
-    "sv6pt5",
     "sv6",
     "sv5",
     "sv4pt5",
@@ -51,6 +48,9 @@
     "sv9",
     "sv8pt5",
     "sv8",
-    "sv7"
+    "sv7",
+    "sv6pt5",
+    "sv6",
+    "sv5"
   ]
 }
