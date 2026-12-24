@@ -1,7 +1,6 @@
 {
-  "last_index": 64,
+  "last_index": 65,
   "history": [
-    "SV9",
     "SVN",
     "SV8a",
     "SV8",
@@ -50,6 +49,7 @@
     "sp6",
     "S11",
     "S10b",
-    "S10a"
+    "S10a",
+    "S10D"
   ]
 }
